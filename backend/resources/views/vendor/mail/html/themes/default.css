@@ -1,0 +1,157 @@
+body,
+body *:not(html):not(style):not(br):not(tr):not(code) {
+    font-family: 'Noto Sans Arabic', 'Tajawal', 'DejaVu Sans', 'Segoe UI', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f7fa;
+    color: #334155;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+table {
+    border-collapse: separate;
+    width: 100%;
+}
+
+td {
+    font-family: inherit;
+    vertical-align: top;
+}
+
+.wrapper {
+    background-color: #f4f7fa;
+    padding: 24px;
+    width: 100%;
+}
+
+.content {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+.header {
+    background-color: #0891b2;
+    padding: 24px 32px;
+    text-align: center;
+    border-radius: 12px 12px 0 0;
+}
+
+.header a {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.body {
+    background-color: #ffffff;
+    border-radius: 0 0 12px 12px;
+    padding: 32px;
+}
+
+.body p {
+    margin: 0 0 16px;
+}
+
+.body h1 {
+    color: #0891b2;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 16px;
+    text-align: start;
+}
+
+.invoice-heading {
+    color: #0891b2;
+}
+
+.button {
+    background-color: #0891b2;
+    border-radius: 8px;
+    color: #ffffff;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0;
+    padding: 12px 24px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.button-primary {
+    background-color: #0891b2;
+}
+
+.button-primary:hover {
+    background-color: #0e7490;
+}
+
+.button-green {
+    background-color: #10b981;
+}
+
+.button-red {
+    background-color: #ef4444;
+}
+
+.panel {
+    background-color: #f0fdfa;
+    border-right: 4px solid #0891b2;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    padding: 16px 20px;
+}
+
+.panel p {
+    margin: 4px 0;
+}
+
+.footer {
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 24px;
+    padding: 16px 32px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 4px 0;
+}
+
+.subcopy {
+    border-top: 1px solid #e2e8f0;
+    color: #94a3b8;
+    font-size: 12px;
+    margin-top: 24px;
+    padding-top: 16px;
+    text-align: center;
+}
+
+.subcopy p {
+    margin: 4px 0;
+}
+
+table hr {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 24px 0;
+}
+
+@media only screen and (max-width: 600px) {
+    .content {
+        padding: 8px;
+    }
+
+    .body {
+        padding: 24px;
+    }
+}
